@@ -75,7 +75,7 @@ Any eventual recommendations will distinguish observations from hypotheses and i
 | Tableau Public | Interactive dashboard based on validated exports |
 | Git and GitHub | Version control, documentation, and portfolio publication |
 
-Database loading, relationship checks, the five analytical queries, and CSV exports are implemented. The Google Sheets workbook and Tableau dashboard remain planned. Important analytical SQL will be written or meaningfully revised by the project author.
+Database loading, relationship checks, the five analytical queries, and CSV exports are implemented. The [Google Sheets workbook specification](docs/google_sheets_spec.md) defines source tabs, scorecard formulas, native pivot views, audit checks, and refresh rules. The live workbook and Tableau dashboard remain planned. Important analytical SQL will be written or meaningfully revised by the project author.
 
 ## Reproduction and development
 
